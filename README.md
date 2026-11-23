@@ -5,34 +5,43 @@
 
 <div align="center">
 
-# ◈ WRITE-UPS
+<br>
 
-### CTFs · Security Labs · Technical Notes
+# `>_ Write-Ups`
 
-**A practical learning journal documenting the process, not just the flag.**
+**CTFs · Security Labs · Technical Notes**
+
+<sub>A practical learning journal that documents the process, not just the flag.</sub>
 
 <br>
 
-[![TryHackMe](https://img.shields.io/badge/Platform-TryHackMe-C11111?style=flat-square&logo=tryhackme&logoColor=white)](./TryHackMe/)
-[![Write-ups](https://img.shields.io/badge/Content-CTF%20Write--ups-2F81F7?style=flat-square)](#-write-ups)
-[![License](https://img.shields.io/badge/License-MIT-238636?style=flat-square)](./LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/muhammadzaid2009-sudo/Write-Ups?style=flat-square&color=E3B341)](https://github.com/muhammadzaid2009-sudo/Write-Ups/stargazers)
+<a href="./TryHackMe/"><img src="https://img.shields.io/badge/Platform-TryHackMe-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
+<a href="https://muhammad-zaid.gitbook.io/muhammad-zaid-ctf-docs/"><img src="https://img.shields.io/badge/GitBook-Read%20online-3884FF?style=for-the-badge&logo=gitbook&logoColor=white" alt="GitBook"></a>
+<a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-238636?style=for-the-badge" alt="MIT License"></a>
 
-<br>
+<br><br>
 
-[Explore write-ups](#-write-ups) · [About this repo](#-about) · [Connect](#-connect)
+<img src="https://img.shields.io/github/directory-file-count/muhammadzaid2009-sudo/Write-Ups/TryHackMe?type=file&extension=md&style=flat-square&label=Write-ups&color=0d1117&labelColor=30363d" alt="Write-up count">
+<img src="https://img.shields.io/github/last-commit/muhammadzaid2009-sudo/Write-Ups?style=flat-square&label=Last%20update&color=0d1117&labelColor=30363d" alt="Last update">
+<img src="https://img.shields.io/github/stars/muhammadzaid2009-sudo/Write-Ups?style=flat-square&color=0d1117&labelColor=30363d" alt="Stars">
+
+<br><br>
+
+[**Browse write-ups**](#-write-ups) &nbsp;·&nbsp; [**Method**](#-how-i-write-them) &nbsp;·&nbsp; [**Roadmap**](#-roadmap) &nbsp;·&nbsp; [**Connect**](#-connect)
 
 </div>
 
----
+<br>
 
-## / ABOUT
+## 📖 About
 
-This repository is my collection of **CTF walkthroughs and cybersecurity lab notes**. I use it to document what I learn while practising enumeration, web security, Linux, privilege escalation, and other security concepts in authorized environments.
+This is my collection of **CTF walkthroughs and cybersecurity lab notes**. I use it to document what I learn while practising enumeration, web security, Linux, privilege escalation, and other security concepts in authorized environments.
 
-The goal is to make each write-up useful beyond the final result: explain the approach, record important findings, and capture the lessons worth remembering.
+Every write-up aims to be useful beyond the final result: explain the approach, record important findings, and capture the lessons worth remembering.
 
-## / WRITE-UPS
+<br>
+
+## 🗂️ Write-ups
 
 <!-- WRITEUPS_START -->
 
@@ -50,32 +59,59 @@ The goal is to make each write-up useful beyond the final result: explain the ap
 
 <!-- WRITEUPS_END -->
 
-> New walkthroughs will be added as I complete and document more labs.
+> New walkthroughs are added as I complete and document more labs.
 
-## / WHAT YOU'LL FIND
+<br>
 
-<div align="center">
+## 🧭 How I write them
+
+Each write-up follows the same path, so they are easy to scan and compare.
+
+```mermaid
+flowchart LR
+    A["🔍 Recon<br/>Scope & services"] --> B["🧪 Enumeration<br/>Dig into what's exposed"]
+    B --> C["💥 Exploitation<br/>Foothold"]
+    C --> D["⬆️ Privilege escalation<br/>Root / admin"]
+    D --> E["📝 Lessons<br/>What I'd do differently"]
+```
+
+**Inside every write-up**
+
+| Section | What it contains |
+| :-- | :-- |
+| **Overview** | The room or machine, difficulty, and the goal. |
+| **Methodology** | The steps I took and *why* I took them. |
+| **Key findings** | The vulnerabilities or misconfigurations that mattered. |
+| **Lessons learned** | Mistakes, dead ends, and what to check first next time. |
+| **References** | Docs and resources for going deeper. |
+
+<br>
+
+## 🎯 What you'll find
 
 | Focus area | What I document |
-|:---|:---|
-| **Reconnaissance** | Enumeration methodology and service discovery |
-| **Web security** | Common web vulnerabilities and testing observations |
-| **Linux security** | System exploration and privilege-escalation concepts |
-| **Windows & AD** | Windows environments and directory-service fundamentals |
-| **Problem solving** | Tool usage, troubleshooting, and lessons learned |
+| :-- | :-- |
+| 🔎 **Reconnaissance** | Enumeration methodology and service discovery |
+| 🌐 **Web security** | Common web vulnerabilities and testing observations |
+| 🐧 **Linux security** | System exploration and privilege-escalation concepts |
+| 🪟 **Windows & AD** | Windows environments and directory-service fundamentals |
+| 🧩 **Problem solving** | Tool usage, troubleshooting, and lessons learned |
 
-</div>
+<br>
 
-## / HOW TO USE
+## 📚 How to use this repo
 
-1. Choose a platform section and open a challenge.
+1. Open a challenge from the list above.
 2. Follow the methodology and technical notes.
 3. Review the key findings and lessons learned.
-4. Use the references to explore concepts further.
+4. Use the references to explore the concepts further.
 
-Write-ups are learning notes. Challenge environments, tools, and exact steps can change, so always validate details in your own authorized lab.
+> [!NOTE]
+> Write-ups are learning notes. Challenge environments, tools, and exact steps can change, so always validate details in your own authorized lab.
 
-## / LEARNING ROADMAP
+<br>
+
+## 🗺️ Roadmap
 
 - [x] Build a foundation through TryHackMe rooms and guided labs
 - [ ] Continue practising web security with PortSwigger Web Security Academy
@@ -84,26 +120,27 @@ Write-ups are learning notes. Challenge environments, tools, and exact steps can
 - [ ] Build and test a personal lab environment
 - [ ] Add more focused notes on detection, investigation, and remediation
 
-## / DISCLAIMER
+<br>
 
-All material in this repository is shared for **educational purposes** and is based on CTFs, intentionally vulnerable systems, and environments where testing is authorized.
+## ⚠️ Disclaimer
 
-Only test systems that you own or have explicit permission to assess. Do not use these notes to access or disrupt systems without authorization.
+> [!WARNING]
+> All material here is shared for **educational purposes** and is based on CTFs, intentionally vulnerable systems, and environments where testing is authorized.
+>
+> Only test systems that you own or have explicit permission to assess. Do not use these notes to access or disrupt systems without authorization.
 
-## / CONNECT
+<br>
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Zaid-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muhammad-zaid2009/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-muhammadzaid2009-C11111?style=flat-square&logo=tryhackme)](https://tryhackme.com/p/muhammadzaid2009)
-[![GitHub](https://img.shields.io/badge/GitHub-muhammadzaid2009--sudo-181717?style=flat-square&logo=github)](https://github.com/muhammadzaid2009-sudo)
-[![Medium](https://img.shields.io/badge/Medium-Articles-000000?style=flat-square&logo=medium)](https://medium.com/@muhammadzaid2009)
-
-</div>
-
----
+## 🤝 Connect
 
 <div align="center">
+
+<a href="https://www.linkedin.com/in/muhammad-zaid2009/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Zaid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://tryhackme.com/p/muhammadzaid2009"><img src="https://img.shields.io/badge/TryHackMe-muhammadzaid2009-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
+<a href="https://github.com/muhammadzaid2009-sudo"><img src="https://img.shields.io/badge/GitHub-muhammadzaid2009--sudo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://medium.com/@muhammadzaid2009"><img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+
+<br><br>
 
 **Built while learning. Updated as I learn more.**
 
