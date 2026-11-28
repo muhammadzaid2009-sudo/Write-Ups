@@ -48,6 +48,7 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 ### TryHackMe
 
 - [Agent T](./TryHackMe/Agent-T.md)
+- [Hammer CTF](./TryHackMe/Hammer-CTF.md)
 - [Operation Promotion](./TryHackMe/Operation-Promotion.md)
 - [Recruite CTF](./TryHackMe/Recruite-CTF.md)
 - [Relevant CTF WriteUp](./TryHackMe/Relevant-CTF-WriteUp.md)
