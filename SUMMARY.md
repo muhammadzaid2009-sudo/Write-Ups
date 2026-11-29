@@ -1,21 +1,30 @@
 # Table of contents
 
-* [🔐 CTF & Security Write-Ups](README.md)
-* [TryHackMe](tryhackme/README.md)
-  * [Agent-T](TryHackMe/Agent-T.md)
-  * [Operation Promotion CTF | TryHackMe | Muhammad Zaid](TryHackMe/Operation-Promotion.md)
-  * [Recruite-CTF](TryHackMe/Recruite-CTF.md)
-  * [TryHackMe Relevant-CTF WriteUp | Muhammad Zaid](TryHackMe/Relevant-CTF-WriteUp.md)
-  * [TryHackMe RootMe-CTF WriteUp](TryHackMe/RootMe-CTF-WriteUp.md)
-  * [Silent Monitor CTF | TryHackMe | Muhammad Zaid](TryHackMe/Silent-Monitor-CTF.md)
-  * [TryHackMe |Simple-CTF | Muhammad Zaid](TryHackMe/Simple-CTF.md)
-  * [Support-CTF](TryHackMe/Support-CTF.md)
-  * [TryHackMe ToolsRus CTF | Muhammad Zaid](TryHackMe/ToolsRus-CTF.md)
-* [PortSwigger](portswigger/README.md)
-  * [Broken-Access-Control](portswigger/broken-access-control/README.md)
-    * [Unprotected admin functionality](<PortSwigger/Broken-Access-Control/Unprotected admin functionality.md>)
-  * [Information-Disclosure](portswigger/information-disclosure/README.md)
-    * [Information disclosure in error messages](<PortSwigger/Information-Disclosure/Information disclosure in error messages.md>)
-  * [SQL Injection](portswigger/sql-injection/README.md)
-    * [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data](<PortSwigger/SQL Injection/SQL injection vulnerability in WHERE clause allowing retrieval of hidden data.md>)
-    * * [Hammer | TryHackMe Write-up](TryHackMe/Hammer-CTF.md)
+* [Home](README.md)
+
+## TryHackMe
+
+* [Agent T](<TryHackMe/Agent-T.md>)
+* [Hammer CTF](<TryHackMe/Hammer-CTF.md>)
+* [Operation Promotion](<TryHackMe/Operation-Promotion.md>)
+* [Recruite CTF](<TryHackMe/Recruite-CTF.md>)
+* [Relevant CTF](<TryHackMe/Relevant-CTF-WriteUp.md>)
+* [RootMe CTF](<TryHackMe/RootMe-CTF-WriteUp.md>)
+* [Silent Monitor CTF](<TryHackMe/Silent-Monitor-CTF.md>)
+* [Simple CTF](<TryHackMe/Simple-CTF.md>)
+* [Support CTF](<TryHackMe/Support-CTF.md>)
+* [ToolsRus CTF](<TryHackMe/ToolsRus-CTF.md>)
+
+## PortSwigger
+
+* [Unprotected admin functionality](<PortSwigger/Broken-Access-Control/Unprotected admin functionality.md>)
+* [Information disclosure in error messages](<PortSwigger/Information-Disclosure/Information disclosure in error messages.md>)
+* [SQL injection in WHERE clause](<PortSwigger/SQL Injection/SQL injection vulnerability in WHERE clause allowing retrieval of hidden data.md>)
+
+## HackTheBox
+
+* Coming soon
+
+## OtherLabs
+
+* Coming soon
