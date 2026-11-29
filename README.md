@@ -58,10 +58,6 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 - [Support CTF](./TryHackMe/Support-CTF.md)
 - [ToolsRus CTF](./TryHackMe/ToolsRus-CTF.md)
 
-### untitled
-
-- [SUMMARY](./untitled/SUMMARY.md)
-
 <!-- WRITEUPS_END -->
 
 > New walkthroughs are added as I complete and document more labs.
