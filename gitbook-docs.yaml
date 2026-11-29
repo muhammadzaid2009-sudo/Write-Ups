@@ -9,3 +9,9 @@ site:
       default: true
       content:
         directory: ./untitled
+    - type: space
+      key: space-2
+      title: Docs
+      path: docs
+      content:
+        directory: ./docs
