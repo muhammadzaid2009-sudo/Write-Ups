@@ -3,15 +3,9 @@ site:
   title: Muhammad Zaid Docs
   structure:
     - type: space
-      key: space-1
+      key: writeups
       title: Cyber-Security-CTFs-WriteUps
-      path: untitled
+      path: writeups
       default: true
       content:
-        directory: ./untitled
-    - type: space
-      key: space-2
-      title: Docs
-      path: docs
-      content:
-        directory: ./docs
+        directory: ./
