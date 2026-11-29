@@ -18,3 +18,4 @@
     * [Information disclosure in error messages](<PortSwigger/Information-Disclosure/Information disclosure in error messages.md>)
   * [SQL Injection](portswigger/sql-injection/README.md)
     * [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data](<PortSwigger/SQL Injection/SQL injection vulnerability in WHERE clause allowing retrieval of hidden data.md>)
+    * * [Hammer | TryHackMe Write-up](TryHackMe/Hammer-CTF.md)
