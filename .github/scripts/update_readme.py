@@ -24,7 +24,7 @@ def main():
         for path in files:
             relative = path.relative_to(ROOT).as_posix()
             title = path.stem.replace("-", " ").replace("_", " ")
-            rows.append(f"| [{title}](./{relative}) |")
+            rows.append(f"| [{title}](<./{relative}>) |")
         sections.append("\n".join(rows))
     generated = "\n\n".join(sections) if sections else "No write-ups added yet."
     pattern = r"(<!-- WRITEUPS_START -->).*?(<!-- WRITEUPS_END -->)"
