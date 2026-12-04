@@ -49,6 +49,7 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 
 | Write-up |
 |---|
+| [Day 02 Key Under the Mat](<./TryHackMe/Advent-Of-Cyber-2026/Day-02-Key Under the Mat.md>) |
 | [Agent T](<./TryHackMe/Agent-T.md>) |
 | [Hammer CTF](<./TryHackMe/Hammer-CTF.md>) |
 | [Operation Promotion](<./TryHackMe/Operation-Promotion.md>) |

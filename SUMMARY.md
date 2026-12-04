@@ -11,6 +11,8 @@
     * [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data.md](<PortSwigger/SQL Injection/SQL injection vulnerability in WHERE clause allowing retrieval of hidden data.md>)
 
 * TryHackMe
+  * Advent-Of-Cyber-2026
+    * [Day-02-Key Under the Mat.md](<TryHackMe/Advent-Of-Cyber-2026/Day-02-Key Under the Mat.md>)
   * [Agent-T.md](<TryHackMe/Agent-T.md>)
   * [Hammer-CTF.md](<TryHackMe/Hammer-CTF.md>)
   * [Operation-Promotion.md](<TryHackMe/Operation-Promotion.md>)
