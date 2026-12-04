@@ -13,6 +13,7 @@
 * TryHackMe
   * Advent-Of-Cyber-2026
     * [Day-02-Key Under the Mat.md](<TryHackMe/Advent-Of-Cyber-2026/Day-02-Key Under the Mat.md>)
+    * [Day-03-Gone-Phishing.md](<TryHackMe/Advent-Of-Cyber-2026/Day-03-Gone-Phishing.md>)
   * [Agent-T.md](<TryHackMe/Agent-T.md>)
   * [Hammer-CTF.md](<TryHackMe/Hammer-CTF.md>)
   * [Operation-Promotion.md](<TryHackMe/Operation-Promotion.md>)
