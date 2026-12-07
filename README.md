@@ -65,6 +65,12 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 | [Support CTF](<./TryHackMe/Support-CTF.md>) |
 | [ToolsRus CTF](<./TryHackMe/ToolsRus-CTF.md>) |
 
+### 🔴 HackTheBox
+
+| Write-up |
+|---|
+| [Spindle](<./HackTheBox/Spindle.md>) |
+
 ### 🟡 PortSwigger
 
 | Write-up |

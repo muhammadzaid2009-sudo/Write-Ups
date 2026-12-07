@@ -27,3 +27,6 @@
   * [Simple-CTF.md](<TryHackMe/Simple-CTF.md>)
   * [Support-CTF.md](<TryHackMe/Support-CTF.md>)
   * [ToolsRus-CTF.md](<TryHackMe/ToolsRus-CTF.md>)
+
+* HackTheBox
+  * [Spindle.md](<HackTheBox/Spindle.md>)
