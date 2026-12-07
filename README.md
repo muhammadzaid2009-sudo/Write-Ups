@@ -63,7 +63,7 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 
 | Write-up |
 |---|
-| [Day 02 Key Under the Mat](<./TryHackMe/Advent-Of-Cyber-2026/Day-02-Key%20Under%20the%20Mat.md>) |
+| [Day 02 Key Under the Mat](<./TryHackMe/Advent-Of-Cyber-2026/Day-02-Key Under the Mat.md>) |
 | [Day 03 Gone Phishing](<./TryHackMe/Advent-Of-Cyber-2026/Day-03-Gone-Phishing.md>) |
 | [Day 04 Home Alone](<./TryHackMe/Advent-Of-Cyber-2026/Day-04-Home-Alone.md>) |
 | [Day 05 Open House](<./TryHackMe/Advent-Of-Cyber-2026/Day-05-Open-House.md>) |
@@ -89,9 +89,9 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 
 | Write-up |
 |---|
-| [Unprotected admin functionality](<./PortSwigger/Broken-Access-Control/Unprotected%20admin%20functionality.md>) |
-| [Information disclosure in error messages](<./PortSwigger/Information-Disclosure/Information%20disclosure%20in%20error%20messages.md>) |
-| [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data](<./PortSwigger/SQL%20Injection/SQL%20injection%20vulnerability%20in%20WHERE%20clause%20allowing%20retrieval%20of%20hidden%20data.md>) |
+| [Unprotected admin functionality](<./PortSwigger/Broken-Access-Control/Unprotected admin functionality.md>) |
+| [Information disclosure in error messages](<./PortSwigger/Information-Disclosure/Information disclosure in error messages.md>) |
+| [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data](<./PortSwigger/SQL Injection/SQL injection vulnerability in WHERE clause allowing retrieval of hidden data.md>) |
 
 <!-- WRITEUPS_END -->
 
