@@ -68,6 +68,7 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 | [Day 04 Home Alone](<./TryHackMe/Advent-Of-Cyber-2026/Day-04-Home-Alone.md>) |
 | [Day 05 Open House](<./TryHackMe/Advent-Of-Cyber-2026/Day-05-Open-House.md>) |
 | [Day 06 hLLM Alone](<./TryHackMe/Advent-Of-Cyber-2026/Day-06-hLLM-Alone.md>) |
+| [Day 07 Home Page Alone](<./TryHackMe/Advent-Of-Cyber-2026/Day-07-Home-Page-Alone.md>) |
 | [Agent T](<./TryHackMe/Agent-T.md>) |
 | [Hammer CTF](<./TryHackMe/Hammer-CTF.md>) |
 | [Operation Promotion](<./TryHackMe/Operation-Promotion.md>) |
