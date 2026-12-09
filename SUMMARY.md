@@ -19,6 +19,7 @@
     * [Day-06-hLLM-Alone.md](<TryHackMe/Advent-Of-Cyber-2026/Day-06-hLLM-Alone.md>)
     * [Day-07-Home-Page-Alone.md](<TryHackMe/Advent-Of-Cyber-2026/Day-07-Home-Page-Alone.md>)
     * [Day-08-Behind-Every-Door.md](<TryHackMe/Advent-Of-Cyber-2026/Day-08-Behind-Every-Door.md>)
+    * [Day-09-Next-Door-Neighbour.md](<TryHackMe/Advent-Of-Cyber-2026/Day-09-Next-Door-Neighbour.md>)
   * [Agent-T.md](<TryHackMe/Agent-T.md>)
   * [Hammer-CTF.md](<TryHackMe/Hammer-CTF.md>)
   * [Operation-Promotion.md](<TryHackMe/Operation-Promotion.md>)
