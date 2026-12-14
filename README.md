@@ -75,6 +75,7 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 | [Day 11 Say the magic words](<./TryHackMe/Advent-Of-Cyber-2026/Day-11-Say-the-magic-words.md>) |
 | [Day 12 Last Cookie Standing](<./TryHackMe/Advent-Of-Cyber-2026/Day-12-Last-Cookie-Standing.md>) |
 | [Day 13 Neighbourhood  Watch](<./TryHackMe/Advent-Of-Cyber-2026/Day-13-Neighbourhood -Watch.md>) |
+| [Day 14 The Pickpocket](<./TryHackMe/Advent-Of-Cyber-2026/Day-14-The-Pickpocket.md>) |
 | [Agent T](<./TryHackMe/Agent-T.md>) |
 | [Hammer CTF](<./TryHackMe/Hammer-CTF.md>) |
 | [Operation Promotion](<./TryHackMe/Operation-Promotion.md>) |

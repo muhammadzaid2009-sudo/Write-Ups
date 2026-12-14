@@ -24,6 +24,7 @@
     * [Day-11-Say-the-magic-words.md](<TryHackMe/Advent-Of-Cyber-2026/Day-11-Say-the-magic-words.md>)
     * [Day-12-Last-Cookie-Standing.md](<TryHackMe/Advent-Of-Cyber-2026/Day-12-Last-Cookie-Standing.md>)
     * [Day-13-Neighbourhood -Watch.md](<TryHackMe/Advent-Of-Cyber-2026/Day-13-Neighbourhood -Watch.md>)
+    * [Day-14-The-Pickpocket.md](<TryHackMe/Advent-Of-Cyber-2026/Day-14-The-Pickpocket.md>)
   * [Agent-T.md](<TryHackMe/Agent-T.md>)
   * [Hammer-CTF.md](<TryHackMe/Hammer-CTF.md>)
   * [Operation-Promotion.md](<TryHackMe/Operation-Promotion.md>)
