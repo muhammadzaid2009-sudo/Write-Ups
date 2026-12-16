@@ -77,6 +77,7 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 | [Day 13 Neighbourhood  Watch](<./TryHackMe/Advent-Of-Cyber-2026/Day-13-Neighbourhood -Watch.md>) |
 | [Day 14 The Pickpocket](<./TryHackMe/Advent-Of-Cyber-2026/Day-14-The-Pickpocket.md>) |
 | [Day 15 Who Turned out the lights](<./TryHackMe/Advent-Of-Cyber-2026/Day-15-Who-Turned-out-the-lights.md>) |
+| [Day 16 Footprint In The Show](<./TryHackMe/Advent-Of-Cyber-2026/Day-16-Footprint-In-The-Show.md>) |
 | [Agent T](<./TryHackMe/Agent-T.md>) |
 | [Hammer CTF](<./TryHackMe/Hammer-CTF.md>) |
 | [Operation Promotion](<./TryHackMe/Operation-Promotion.md>) |
