@@ -28,6 +28,7 @@
     * [Day-15-Who-Turned-out-the-lights.md](<TryHackMe/Advent-Of-Cyber-2026/Day-15-Who-Turned-out-the-lights.md>)
     * [Day-16-Footprint-In-The-Show.md](<TryHackMe/Advent-Of-Cyber-2026/Day-16-Footprint-In-The-Show.md>)
     * [Day-17-Unwrap-the-evidence.md](<TryHackMe/Advent-Of-Cyber-2026/Day-17-Unwrap-the-evidence.md>)
+    * [Day-18-Homemade.md](<TryHackMe/Advent-Of-Cyber-2026/Day-18-Homemade.md>)
   * [Agent-T.md](<TryHackMe/Agent-T.md>)
   * [Hammer-CTF.md](<TryHackMe/Hammer-CTF.md>)
   * [Operation-Promotion.md](<TryHackMe/Operation-Promotion.md>)
