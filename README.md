@@ -80,6 +80,7 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 | [Day 16 Footprint In The Show](<./TryHackMe/Advent-Of-Cyber-2026/Day-16-Footprint-In-The-Show.md>) |
 | [Day 17 Unwrap the evidence](<./TryHackMe/Advent-Of-Cyber-2026/Day-17-Unwrap-the-evidence.md>) |
 | [Day 18 Homemade](<./TryHackMe/Advent-Of-Cyber-2026/Day-18-Homemade.md>) |
+| [Day 19 Battle Plan](<./TryHackMe/Advent-Of-Cyber-2026/Day-19-Battle-Plan.md>) |
 | [Agent T](<./TryHackMe/Agent-T.md>) |
 | [Hammer CTF](<./TryHackMe/Hammer-CTF.md>) |
 | [Operation Promotion](<./TryHackMe/Operation-Promotion.md>) |
