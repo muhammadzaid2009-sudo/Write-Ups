@@ -30,6 +30,7 @@
     * [Day-17-Unwrap-the-evidence.md](<TryHackMe/Advent-Of-Cyber-2026/Day-17-Unwrap-the-evidence.md>)
     * [Day-18-Homemade.md](<TryHackMe/Advent-Of-Cyber-2026/Day-18-Homemade.md>)
     * [Day-19-Battle-Plan.md](<TryHackMe/Advent-Of-Cyber-2026/Day-19-Battle-Plan.md>)
+    * [Day-20-Casing-the-Joint.md](<TryHackMe/Advent-Of-Cyber-2026/Day-20-Casing-the-Joint.md>)
   * [Agent-T.md](<TryHackMe/Agent-T.md>)
   * [Hammer-CTF.md](<TryHackMe/Hammer-CTF.md>)
   * [Operation-Promotion.md](<TryHackMe/Operation-Promotion.md>)
