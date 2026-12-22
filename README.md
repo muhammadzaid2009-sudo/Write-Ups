@@ -83,6 +83,7 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 | [Day 19 Battle Plan](<./TryHackMe/Advent-Of-Cyber-2026/Day-19-Battle-Plan.md>) |
 | [Day 20 Casing the Joint](<./TryHackMe/Advent-Of-Cyber-2026/Day-20-Casing-the-Joint.md>) |
 | [Day 21 Top Of The Stairs](<./TryHackMe/Advent-Of-Cyber-2026/Day-21-Top-Of-The-Stairs.md>) |
+| [Day 22 Booby Trapped Invite](<./TryHackMe/Advent-Of-Cyber-2026/Day-22-Booby-Trapped-Invite.md>) |
 | [Agent T](<./TryHackMe/Agent-T.md>) |
 | [Hammer CTF](<./TryHackMe/Hammer-CTF.md>) |
 | [Operation Promotion](<./TryHackMe/Operation-Promotion.md>) |

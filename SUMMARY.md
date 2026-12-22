@@ -32,6 +32,7 @@
     * [Day-19-Battle-Plan.md](<TryHackMe/Advent-Of-Cyber-2026/Day-19-Battle-Plan.md>)
     * [Day-20-Casing-the-Joint.md](<TryHackMe/Advent-Of-Cyber-2026/Day-20-Casing-the-Joint.md>)
     * [Day-21-Top-Of-The-Stairs.md](<TryHackMe/Advent-Of-Cyber-2026/Day-21-Top-Of-The-Stairs.md>)
+    * [Day-22-Booby-Trapped-Invite.md](<TryHackMe/Advent-Of-Cyber-2026/Day-22-Booby-Trapped-Invite.md>)
   * [Agent-T.md](<TryHackMe/Agent-T.md>)
   * [Hammer-CTF.md](<TryHackMe/Hammer-CTF.md>)
   * [Operation-Promotion.md](<TryHackMe/Operation-Promotion.md>)
