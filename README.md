@@ -85,6 +85,7 @@ Every write-up aims to be useful beyond the final result: explain the approach, 
 | [Day 21 Top Of The Stairs](<./TryHackMe/Advent-Of-Cyber-2026/Day-21-Top-Of-The-Stairs.md>) |
 | [Day 22 Booby Trapped Invite](<./TryHackMe/Advent-Of-Cyber-2026/Day-22-Booby-Trapped-Invite.md>) |
 | [Day 23 IAM Home Alone](<./TryHackMe/Advent-Of-Cyber-2026/Day-23-IAM-Home-Alone.md>) |
+| [Day 24 Marry Christmas Ya Filthy  Animal](<./TryHackMe/Advent-Of-Cyber-2026/Day-24-Marry-Christmas-Ya-Filthy- Animal.md>) |
 | [Agent T](<./TryHackMe/Agent-T.md>) |
 | [Hammer CTF](<./TryHackMe/Hammer-CTF.md>) |
 | [Operation Promotion](<./TryHackMe/Operation-Promotion.md>) |
